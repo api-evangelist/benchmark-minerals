@@ -71,13 +71,16 @@ artifacts:
   heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-25.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-12-12T092833.yml:
+  kin/checks-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -146,6 +149,12 @@ artifacts:
   kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-20T005209.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-21T140332.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/benchmark-minerals-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -211,9 +220,51 @@ artifacts:
   openapi/benchmark-minerals-synthetic-graphite-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/benchmark-minerals-anodes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-black-mass-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-cathodes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-cobalt-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-electrolyte-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-lithium-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-lithium-ion-battery-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-lithium-ion-battery-raw-material-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-manganese-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-natural-graphite-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-nickel-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/benchmark-minerals-prices-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/benchmark-minerals-rare-earths-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-spotlight-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/benchmark-minerals-synthetic-graphite-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/benchmark-minerals-packages.yml:
     method: searched
     evidence: declared in the artifact
